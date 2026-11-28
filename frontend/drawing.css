@@ -1,0 +1,32 @@
+:root {
+  --bg: #edf6fc;
+  --surface: #f9fdff;
+  --ink: #192f42;
+  --muted: #4c657a;
+  --accent: #235eac;
+  --on-accent: #f1f7fe;
+  --good: #226654;
+  --warn: #a6354d;
+  --line: #bdd2e2;
+  --wash: #deecfa;
+  --on-good: #fffaf7;
+  --radius: 0px;
+  --font-body: "Avenir Next";
+  --font-head: "PingFang SC";
+  --h1: 52px;
+  --h2: 18px;
+  --heading-weight: 820;
+  --metric-ink: #235eac;
+  --pad: 17px;
+  --metric-size: 31px;
+  --queue-height: 370px;
+}
+
+.nav-note { color: var(--muted); }
+.mast { grid-area: mast; }
+.nav { grid-area: nav; }
+.footer { display: flex; justify-content: space-between; color: var(--muted); border-top: 1px solid #a6bdd1; padding-block: 10px; font-size: 12px; }
+.mast .desk { margin: 0 0 7px; color: var(--muted); font-size: 12px; font-weight: 720; text-transform: uppercase; letter-spacing: 0.102em; }
+h1 { margin: 0; font-family: var(--font-head), var(--font-body), sans-serif; font-size: clamp(30px,4.6vw,var(--h1)); line-height: 1.12; font-weight: var(--heading-weight); }
+h2 { margin: 0; font-family: var(--font-head), var(--font-body), sans-serif; font-size: var(--h2); }
+.footer { display: flex; justify-content: space-between; color: var(--muted); border-top: 1px solid var(--line); padding-block: 12px; font-size: 12px; }

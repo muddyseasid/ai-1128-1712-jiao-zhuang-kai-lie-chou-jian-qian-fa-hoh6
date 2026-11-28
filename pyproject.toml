@@ -1,0 +1,10 @@
+[project]
+name = "bindroom"
+version = "1.0.0"
+description = "胶装开裂抽检签发"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"

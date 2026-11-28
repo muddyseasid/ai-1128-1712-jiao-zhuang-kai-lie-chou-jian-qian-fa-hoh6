@@ -1,0 +1,6 @@
+#list { margin: 0; padding: 0; list-style: none; }
+.ticket { display: grid; grid-template-columns: minmax(104px,1fr) minmax(44px,auto) minmax(55px,auto); align-items: center; gap: 4px; text-align: left; min-height: 42px; width: 100%; padding: 6px 12px; background: transparent; border: 0; border-bottom: 1px solid #c1d4e1; }
+.ticket[aria-pressed=true], .ticket:hover { background: #e0ecf6; }
+.object { overflow: hidden; display: grid; gap: 4px; font-size: 12px; }
+.object small { white-space: nowrap; text-overflow: ellipsis; overflow: hidden; color: var(--muted); }
+.badge { justify-self: end; font-size: 10px; font-weight: 750; padding: 2px 7px; border: 1px solid currentColor; border-radius: 1px; white-space: nowrap; }

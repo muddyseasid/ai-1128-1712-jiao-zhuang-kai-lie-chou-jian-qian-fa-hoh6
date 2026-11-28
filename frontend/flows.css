@@ -1,0 +1,5 @@
+.kpi { min-width: 0; border: 1px solid #c1d4e1; padding: 6px 12px; font-size: 12px; }
+.kpi dt { color: var(--muted); }
+.kpi dd { margin: 6px 0 0; font-weight: 784; font-size: clamp(18px,2.4vw,var(--metric-size)); text-align: right; line-height: 1.15; color: var(--metric-ink); }
+.chart-mark { min-height: 29px; min-width: 38px; padding: 2px 7px; color: var(--ink); background: #e0ecf6; border: 1px solid #a9c2d6; border-radius: 1px; font-size: 10px; font-weight: 720; }
+.chart-mark:hover { outline: 1px solid var(--accent); outline-offset: 2px; }
